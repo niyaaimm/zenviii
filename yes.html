@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I also like you ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+body{
+  background: linear-gradient(180deg,#ff6b81,#ffd166);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  text-align: center;
+}
+h1{
+  font-size: 56px;
+  animation: pop 1s ease forwards;
+}
+@keyframes pop {
+  0%{transform: scale(0);}
+  80%{transform: scale(1.1);}
+  100%{transform: scale(1);}
+}
+.heart{
+  position: absolute;
+  font-size: 24px;
+  animation: float 5s linear infinite;
+}
+@keyframes float {
+  from{transform: translateY(0); opacity:1;}
+  to{transform: translateY(-800px); opacity:0;}
+}
+</style>
+</head>
+<body>
+  <h1>I Love  You 2 my zenvi pennee😭❤️</h1>
+  <h4>ENTHANELUM IVDE VERE VANNATHALLE THAZE OLLATH VAYIKANAM TTAAAA...🌝 <h4>
+    <p>💕</p>
+  <p>Ariyuledi koche evdenn thodanganam enn but the fact is like you love you so soo much the moment i realised that was the time when we stopped texting and i felt like texting you was smthin wrong bcs you know you and ben , dk mind was little upset losing you but no problem it was not new heyy listen me its a new yaer but also samramilla theri kettalum i still love you and im so so ready to wait years, decades for you bcs you are a 10/10 girl and you are motivator my korangi forever , after alna i got that comfort from you even your answer is no no problem love doesnt need the yes of second person if its yes zenvia lets be like -keep private until permanant enikk ninne orupaad ishtodi im typing literally crying and eating choor with meen fry yea savala also makes me cry now you also....sarcasam got little bit over the fact is i love you so so much my korangi zenvia zera anil aka anilnte mwoleeee love you so so much💕</p>
+    <footer>
+  <p>© 2025 Made with 💕 by your sani</p>
+</footer>
+
+  
+
+<script>
+function createHeart(){
+  const heart = document.createElement('div');
+  heart.classList.add('heart');
+  heart.innerText = ['❤️','💖','💕','💘','💞'][Math.floor(Math.random()*5)];
+  heart.style.left = Math.random() * 100 + 'vw';
+  heart.style.animationDuration = (3 + Math.random()*3) + 's';
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),5000);
+}
+setInterval(createHeart,200);
+</script>
+</body>
+</html>
+
